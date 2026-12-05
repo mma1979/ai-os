@@ -11,6 +11,7 @@ Total installed skills: **296**
 | `agent-desktop` | `agent-desktop` | `agent-engineer` | Operate desktop applications on macOS, Windows and Linux through native accessibility trees, using the agent-desktop CLI. Use when an AI ... |
 | `agent-organizer` | `agent-organizer` | `agent-engineer` | Expert agent organizer specializing in multi-agent orchestration, team assembly, and workflow optimization. Masters task decomposition, a... |
 | `agentdb-semantic-vector-search` | `dnyoussef-agentdb-semantic-vector-search` | `rag-data-engineer` | Build semantic vector search systems with AgentDB for intelligent document retrieval, RAG applications, and knowledge bases using embeddi... |
+| `ai-business-analytics` | `sickn33-business-analyst` | `business-analyst` | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI framew... |
 | `ai-engineer` | `ai-engineer` | `agent-engineer` | Expert AI engineer specializing in AI system design, model implementation, and production deployment. Masters multiple AI frameworks and ... |
 | `algorithmic-art` | `algorithmic-art` | `software-architect` | Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating a... |
 | `angular-architect` | `angular-architect` | `frontend-developer` | Expert Angular architect mastering Angular 15+ with enterprise patterns. Specializes in RxJS, NgRx state management, micro-frontend archi... |
@@ -34,8 +35,7 @@ Total installed skills: **296**
 | `brainstorming-research-ideas` | `brainstorming-research-ideas` | `research-scientist` | Guides researchers through structured ideation frameworks to discover high-impact research directions. Use when exploring new problem spa... |
 | `brand-guidelines` | `brand-guidelines` | `software-architect` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. ... |
 | `build-engineer` | `build-engineer` | `devops-engineer` | Expert build engineer specializing in build system optimization, compilation strategies, and developer productivity. Masters modern build... |
-| `business-analyst` | `business-analyst` | `rag-data-engineer` | Expert business analyst specializing in requirements gathering, process improvement, and data-driven decision making. Masters stakeholder... |
-| `business-analyst` | `sickn33-business-analyst` | `rag-data-engineer` | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI framew... |
+| `business-analyst` | `business-analyst` | `business-analyst` | Expert business analyst specializing in requirements gathering, process improvement, and data-driven decision making. Masters stakeholder... |
 | `c4-architecture` | `softaworks-c4-architecture` | `software-architect` | Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system arch... |
 | `c4-modeling` | `consiliency-c4-modeling` | `software-architect` | C4 architectural modeling for documenting software architecture. Use when creating architecture diagrams, planning new systems, communica... |
 | `canvas-design` | `canvas-design` | `software-architect` | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a ... |

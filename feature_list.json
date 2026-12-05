@@ -40,6 +40,17 @@
         "FEAT-001"
       ],
       "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync"
+    },
+    {
+      "id": "FEAT-005",
+      "name": "Phase 1 Governance Sync, C# Subagent & Slug Collision Fix",
+      "description": "Eliminate double-injected ~/.gemini/AGENTS.md, unify global instruction sync across ~/.gemini/GEMINI.md, ~/.config/opencode/AGENTS.md, ~/.claude/CLAUDE.md, and ~/.codex/AGENTS.md, add personas/csharp.md (5 utility subagents), resolve business-analyst slug collision (ai-business-analytics), and fix JSON array serialization + duplicate slug checks in validate-workspace.ps1.",
+      "status": "completed",
+      "dependencies": [
+        "FEAT-003",
+        "FEAT-004"
+      ],
+      "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync && node skills/harness-creator/scripts/validate-harness.mjs --target ."
     }
   ]
 }

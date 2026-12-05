@@ -15,6 +15,9 @@ numbers, and an actionable recommendation.
 
 ## Skills
 
+### Business & AI analytics
+`business-analyst`, `ai-business-analytics` (`sickn33-business-analyst`)
+
 ### Market & trend research
 `market-researcher`, `competitive-analyst`, `trend-analyst`, `research-analyst`
 

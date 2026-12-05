@@ -1,6 +1,6 @@
 # Personas
 
-Skill library grouped into **15 domain personas** + **4 utility subagents** + **20 meta-skills** (covering all 296 installed skill folders). Each persona = one `.md` agent file with frontmatter (`name`, `description`) + skill roster + operating rules.
+Skill library grouped into **15 domain personas** + **5 utility subagents** + **20 meta-skills** (covering all 296 installed skill folders). Each persona = one `.md` agent file with frontmatter (`name`, `description`) + skill roster + operating rules.
 
 **Source of truth:** `D:\workspaces\agents\personas\` (symlinked at `C:\Users\mma_7\.agents\personas\`)
 **Live mirror (auto-loaded by opencode):** `C:\Users\mma_7\.config\opencode\agents\`
@@ -19,7 +19,7 @@ pwsh -NoProfile -File D:\workspaces\agents\scripts\validate-workspace.ps1 -Sync
 | `ml-engineer` | Training, fine-tuning, distributed, multimodal, interpretability, production ML/NLP | 42 |
 | `llm-inference` | Serving, quantization, context, inference perf, LLM architecture | 19 |
 | `mlops-engineer` | Tracking, cloud GPU, eval harnesses, data curation, ML platform | 13 |
-| `rag-data-engineer` | Retrieval, vector DBs, semantic memory (`leann-memory`), embeddings, tokenizers, search | 13 |
+| `rag-data-engineer` | Retrieval, vector DBs, semantic memory (`leann-memory`), embeddings, tokenizers, search | 12 |
 | `agent-engineer` | Agents, prompting, structured output, Claude/Gemini APIs, MCP servers, LLM tracing, harnesses, multi-agent orchestration | 34 |
 | `software-architect` | System design, backend/API contracts, diagrams, tool/plan design, review & refactoring, docs, Playwright E2E | 34 |
 | `research-scientist` | Ideation, papers, figures, posters, talks, ARA artifacts | 12 |
@@ -28,15 +28,16 @@ pwsh -NoProfile -File D:\workspaces\agents\scripts\validate-workspace.ps1 -Sync
 | `software-developer` | Application code in any language/framework, data access, embedded/game/IoT | 29 |
 | `frontend-developer` | Web/mobile/desktop UI, design systems, UX, accessibility | 13 |
 | `data-engineer` | Pipelines, ETL, analytics SQL, data science, database administration | 7 |
-| `business-analyst` | Market/product/process/quant analysis, GTM, legal & fintech advisory | 16 |
+| `business-analyst` | Market/product/process/quant analysis, AI analytics, GTM, legal & fintech advisory | 18 |
 | `windows-automation` | PowerShell scripting, Windows/AD/M365 administration, IT ops routing | 8 |
 | `reliability-engineer` | SLOs, performance, chaos, incidents, QA & test automation | 9 |
 
-## Utility Subagents (4)
+## Utility Subagents (5)
 
 | Subagent | Role & Constraint |
 |---|---|
 | `semble-search` | Semantic code/docs/config search via `semble`. Prefer over Bash/Read for exploratory lookups. |
+| `csharp` | C#/.NET code intelligence via `csharp-ls` (definitions, references, hover, diagnostics). Prefer for `*.sln`/`*.csproj`/`*.cs` codebases. |
 | `cavecrew-investigator` | Read-only code locator (`Defs`/`Refs`/`Callers`/`Tests`). Emits caveman-compressed `path:line` tables (~60% fewer tokens). |
 | `cavecrew-builder` | Surgical 1–2 file edits where scope is obvious. Hard-refuses 3+ files. Returns diff receipt. |
 | `cavecrew-reviewer` | Severity-tagged (`🔴 bug`, `🟡 risk`, `🔵 nit`, `❓ question`) diff/branch/file reviewer. |
@@ -86,13 +87,12 @@ Eval: `evaluating-llms-harness` (`lm-evaluation-harness`),
 Data: `nemo-curator`
 Platform: `mlops-engineer`
 
-### rag-data-engineer (13)
+### rag-data-engineer (12)
 Retrieval & memory: `chroma`, `pinecone`, `qdrant-vector-search` (`qdrant`), `faiss`,
 `agentdb-semantic-vector-search` (`dnyoussef-agentdb-semantic-vector-search`),
 `leann-memory`, `llamaindex`, `langchain`
 Embeddings/tokenizers: `sentence-transformers`, `sentencepiece`,
 `huggingface-tokenizers`
-Analytics: `business-analyst` (`sickn33-business-analyst`)
 Search: `search-specialist`
 
 ### agent-engineer (34)
@@ -181,7 +181,8 @@ Pipelines: `data-engineer`, `data-engineer-2` (`data-engineer-pro`)
 Analytics & data science: `data-analyst`, `data-scientist`, `data-researcher`
 Databases: `database-administrator`, `database-optimizer`
 
-### business-analyst (16)
+### business-analyst (18)
+Business & AI analytics: `business-analyst`, `ai-business-analytics` (`sickn33-business-analyst`)
 Market research: `market-researcher`, `competitive-analyst`, `trend-analyst`,
 `research-analyst`
 Product & delivery: `product-manager`, `project-manager`, `scrum-master`

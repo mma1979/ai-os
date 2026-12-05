@@ -9,6 +9,12 @@ $personasDir = Join-Path $root 'personas'
 $opencodeAgents = 'C:\Users\mma_7\.config\opencode\agents'
 $skillsMirrorAgentsMd = 'D:\workspaces\skills\AGENTS.md'
 $agyPluginsDir = 'C:\Users\mma_7\.gemini\config\plugins'
+$globalInstructionMirrors = @(
+    'C:\Users\mma_7\.gemini\GEMINI.md',
+    'C:\Users\mma_7\.config\opencode\AGENTS.md',
+    'C:\Users\mma_7\.claude\CLAUDE.md',
+    'C:\Users\mma_7\.codex\AGENTS.md'
+)
 
 Write-Host '=== 1. PARSING PERSONAS & META SKILLS ==='
 $personaFiles = Get-ChildItem $personasDir -Filter '*.md' | Where-Object { $_.Name -ne 'README.md' }
@@ -52,6 +58,7 @@ $skillFolders = Get-ChildItem $skillsDir -Directory | Sort-Object Name
 $indexEntries = @()
 $errors = @()
 $brokenLinks = @()
+$seenSlugs = @{}
 
 foreach ($f in $skillFolders) {
     $md = Join-Path $f.FullName 'SKILL.md'
@@ -66,6 +73,11 @@ foreach ($f in $skillFolders) {
         $slug = $Matches[1].Trim().Trim('"').Trim("'")
     } else {
         $errors += ("Missing frontmatter name in: " + $f.Name)
+    }
+    if ($seenSlugs.ContainsKey($slug)) {
+        $errors += ("Duplicate frontmatter name slug '" + $slug + "' in folders: '" + $seenSlugs[$slug] + "' and '" + $f.Name + "'")
+    } else {
+        $seenSlugs[$slug] = $f.Name
     }
     if ($raw -notmatch '(?m)^description:') {
         $errors += ("Missing frontmatter description in: " + $f.Name)
@@ -108,7 +120,7 @@ foreach ($f in $skillFolders) {
         slug = $slug
         folder = $f.Name
         path = ("skills/" + $f.Name + "/SKILL.md")
-        personas = $owners
+        personas = @($owners)
         lines = $lines.Count
         summary = $descText
     }
@@ -164,6 +176,22 @@ if ($Sync) {
     if (Test-Path (Split-Path $skillsMirrorAgentsMd -Parent)) {
         Copy-Item (Join-Path $root 'AGENTS.md') $skillsMirrorAgentsMd -Force
         Write-Host ("  Synced AGENTS.md to " + $skillsMirrorAgentsMd)
+    }
+    $canonicalAgentsRaw = Get-Content (Join-Path $root 'AGENTS.md') -Raw
+    $globalAgentsBody = ([regex]::Replace($canonicalAgentsRaw, '(?s)\r?\n?<!-- WORKSPACE_AGENTS_ONLY_START -->.*?<!-- WORKSPACE_AGENTS_ONLY_END -->\r?\n?', '')).TrimEnd()
+    foreach ($mirrorPath in $globalInstructionMirrors) {
+        $mirrorParent = Split-Path $mirrorPath -Parent
+        if (Test-Path $mirrorParent) {
+            $sembleBlock = ''
+            if (Test-Path $mirrorPath) {
+                $existingMirror = Get-Content $mirrorPath -Raw
+                if ($existingMirror -match '(?s)(<!-- SEMBLE_START -->.*?<!-- SEMBLE_END -->)') {
+                    $sembleBlock = "`r`n`r`n" + $Matches[1].Trim()
+                }
+            }
+            ($globalAgentsBody + $sembleBlock + "`r`n") | Set-Content -Path $mirrorPath -Encoding UTF8 -NoNewline
+            Write-Host ("  Synced global instructions to " + $mirrorPath)
+        }
     }
     $canonicalPluginsDir = Join-Path $root 'plugins'
     if ((Test-Path $canonicalPluginsDir) -and (Test-Path $agyPluginsDir)) {

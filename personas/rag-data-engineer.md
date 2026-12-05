@@ -26,9 +26,6 @@ layer on top of data. Also covers embedding-model selection and tokenizer work.
 ### Search
 `search-specialist`
 
-### Analytics
-`business-analyst` (`sickn33-business-analyst`)
-
 ## When to spawn
 - Design or fix a RAG pipeline (chunk → embed → retrieve → rerank → cite)
 - Pick/build a vector index or compressed local semantic memory (`leann-memory`)
@@ -40,4 +37,4 @@ layer on top of data. Also covers embedding-model selection and tokenizer work.
 - Report: retrieval metrics (recall@k, MRR), index size/cost, latency,
   chunking rationale.
 - Prompt/agent orchestration → `agent-engineer`; model training → `ml-engineer`;
-  infra → `mlops-engineer`.
+  infra → `mlops-engineer`; business KPIs/analytics → `business-analyst`.
