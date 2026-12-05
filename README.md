@@ -3,7 +3,7 @@
 > Canonical central hub for AI coding agent personas, skill library, and operational harnesses.
 
 [![Harness Validation](https://img.shields.io/badge/Harness_Score-100%2F100-brightgreen.svg)](#harness-architecture--verification)
-[![Skills Indexed](https://img.shields.io/badge/Skills-293_Loaded-blue.svg)](personas/skill-index.json)
+[![Skills Indexed](https://img.shields.io/badge/Skills-296_Loaded-blue.svg)](personas/skill-index.json)
 [![Domain Personas](https://img.shields.io/badge/Personas-15_Domain_+_4_Utility-purple.svg)](personas/README.md)
 
 ---
@@ -49,11 +49,11 @@ d:\workspaces\agents\
 │   ├── cavecrew-investigator.md # Read-only symbol/caller locator (~60% token savings)
 │   ├── cavecrew-builder.md    # Surgical 1–2 file edit subagent
 │   └── cavecrew-reviewer.md   # Severity-tagged diff & PR review subagent
-└── skills/                    # 293 specialized skills across all technical domains
+└── skills/                    # 296 specialized skills across all technical domains
     ├── 0xdarkmatter-tool-discovery/ # Workspace-aware persona & skill router
     ├── harness-creator/       # Coding agent harness creator, auditor & benchmark
     ├── leann-memory/          # Compressed local semantic memory search (leann-core)
-    └── ... (289 other domain skills)
+    └── ... (292 other domain skills)
 ```
 
 ---
@@ -66,7 +66,7 @@ Every task is routed through a domain persona or a token-efficient utility subag
 
 | Persona | Primary Focus | Key Skills & Tools |
 |---|---|---|
-| [`agent-engineer`](personas/agent-engineer.md) | Agent loops, tool/MCP design, structured outputs, tracing, harnesses, multi-agent orchestration | `harness-creator`, `mcp-builder`, `skill-creator`, `claude-api`, `gemini-api-dev`, `dspy`, `instructor` |
+| [`agent-engineer`](personas/agent-engineer.md) | Agent loops, tool/MCP design, structured outputs, tracing, harnesses, multi-agent orchestration | `harness-creator`, `mcp-builder`, `skill-creator`, `cua-driver`, `claude-api`, `gemini-api-dev`, `dspy`, `instructor` |
 | [`software-architect`](personas/software-architect.md) | System design, C4/Mermaid diagrams, API design, plans, code review & refactoring, docs, Playwright | `c4-architecture`, `mermaid-diagrams`, `writing-plans`, `code-reviewer`, `api-designer`, `webapp-testing` |
 | [`ml-engineer`](personas/ml-engineer.md) | Training, fine-tuning (LoRA/TRL), RLHF/GRPO, distributed launch, robotics, production ML/NLP | `peft`, `unsloth`, `grpo-rl-training`, `verl`, `deepspeed`, `pytorch-fsdp2`, `flash-attention` |
 | [`llm-inference`](personas/llm-inference.md) | Serving engines, quantization (GGUF/AWQ/GPTQ), speculative decoding, KV cache, LLM architecture | `vllm`, `sglang`, `tensorrt-llm`, `gguf`, `awq`, `speculative-decoding`, `long-context`, `llm-architect` |

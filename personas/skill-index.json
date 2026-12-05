@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-11T15:03:53Z",
-  "total_skills": 293,
+  "generated_at": "2026-11-20T12:26:02Z",
+  "total_skills": 296,
   "skills": [
     {
       "slug": "autoresearch",
@@ -16,7 +16,7 @@
       "path": "skills/0xdarkmatter-tool-discovery/SKILL.md",
       "personas": "meta",
       "lines": 78,
-      "summary": "Recommend the right workspace personas, utility subagents, and skills for any task across all 19 personas and 293 installed skills. Trigg..."
+      "summary": "Recommend the right workspace personas, utility subagents, and skills for any task across all 19 personas and 296 installed skills. Trigg..."
     },
     {
       "slug": "devops-runbooks",
@@ -73,6 +73,14 @@
       "personas": "security-engineer",
       "lines": 57,
       "summary": "Active Directory security specialist analyzing identity configuration, privileged group design, delegation, authentication policies, lega..."
+    },
+    {
+      "slug": "agent-desktop",
+      "folder": "agent-desktop",
+      "path": "skills/agent-desktop/SKILL.md",
+      "personas": "agent-engineer",
+      "lines": 120,
+      "summary": "Operate desktop applications on macOS, Windows and Linux through native accessibility trees, using the agent-desktop CLI. Use when an AI ..."
     },
     {
       "slug": "agent-organizer",
@@ -563,6 +571,14 @@
       "summary": "Expert C# developer specializing in modern .NET development, ASP.NET Core, and cloud-native applications. Masters C# 12 features, Blazor,..."
     },
     {
+      "slug": "cua-driver",
+      "folder": "cua-driver",
+      "path": "skills/cua-driver/SKILL.md",
+      "personas": "agent-engineer",
+      "lines": 107,
+      "summary": "Drive a native GUI app (macOS, Windows, Linux) via the cua-driver CLI (default) or MCP server; snapshot its accessibility tree, act throu..."
+    },
+    {
       "slug": "customer-success-manager",
       "folder": "customer-success-manager",
       "path": "skills/customer-success-manager/SKILL.md",
@@ -849,6 +865,14 @@
       "personas": "rag-data-engineer",
       "lines": 221,
       "summary": "Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and v..."
+    },
+    {
+      "slug": "find-skills",
+      "folder": "find-skills",
+      "path": "skills/find-skills/SKILL.md",
+      "personas": "agent-engineer",
+      "lines": 141,
+      "summary": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that ..."
     },
     {
       "slug": "fintech-engineer",

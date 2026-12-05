@@ -1,6 +1,6 @@
 # Personas
 
-Skill library grouped into **15 domain personas** + **4 utility subagents** + **20 meta-skills** (covering all 293 installed skill folders). Each persona = one `.md` agent file with frontmatter (`name`, `description`) + skill roster + operating rules.
+Skill library grouped into **15 domain personas** + **4 utility subagents** + **20 meta-skills** (covering all 296 installed skill folders). Each persona = one `.md` agent file with frontmatter (`name`, `description`) + skill roster + operating rules.
 
 **Source of truth:** `D:\workspaces\agents\personas\` (symlinked at `C:\Users\mma_7\.agents\personas\`)
 **Live mirror (auto-loaded by opencode):** `C:\Users\mma_7\.config\opencode\agents\`
@@ -20,7 +20,7 @@ pwsh -NoProfile -File D:\workspaces\agents\scripts\validate-workspace.ps1 -Sync
 | `llm-inference` | Serving, quantization, context, inference perf, LLM architecture | 19 |
 | `mlops-engineer` | Tracking, cloud GPU, eval harnesses, data curation, ML platform | 13 |
 | `rag-data-engineer` | Retrieval, vector DBs, semantic memory (`leann-memory`), embeddings, tokenizers, search | 13 |
-| `agent-engineer` | Agents, prompting, structured output, Claude/Gemini APIs, MCP servers, LLM tracing, harnesses, multi-agent orchestration | 31 |
+| `agent-engineer` | Agents, prompting, structured output, Claude/Gemini APIs, MCP servers, LLM tracing, harnesses, multi-agent orchestration | 34 |
 | `software-architect` | System design, backend/API contracts, diagrams, tool/plan design, review & refactoring, docs, Playwright E2E | 34 |
 | `research-scientist` | Ideation, papers, figures, posters, talks, ARA artifacts | 12 |
 | `security-engineer` | SAST/DAST/SCA, LLM guardrails, audit & offensive testing | 12 |
@@ -95,10 +95,10 @@ Embeddings/tokenizers: `sentence-transformers`, `sentencepiece`,
 Analytics: `business-analyst` (`sickn33-business-analyst`)
 Search: `search-specialist`
 
-### agent-engineer (31)
+### agent-engineer (34)
 Frameworks & SDKs: `crewai-multi-agent` (`crewai`), `autogpt-agents` (`autogpt`), `dspy`,
 `evolving-ai-agents` (`a-evolve`), `claude-api`
-Harnesses, MCP & skills: `harness-creator`, `mcp-builder`, `skill-creator`
+Harnesses, MCP & skills: `harness-creator`, `mcp-builder`, `skill-creator`, `cua-driver`, `agent-desktop`, `find-skills`
 Prompting/structured: `senior-prompt-engineer` (`alirezarezvani-senior-prompt-engineer`),
 `outlines`, `guidance`, `instructor`
 Observability: `langsmith-observability` (`langsmith`), `phoenix-observability` (`phoenix`)

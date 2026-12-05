@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cua-driver": {
+      "command": "C:/Users/mma_7/AppData/Local/Programs/Cua/cua-driver/bin/cua-driver.exe",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

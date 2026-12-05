@@ -1,6 +1,6 @@
 # Workspace Skills Catalog (Auto-Generated)
 
-Total installed skills: **293**
+Total installed skills: **296**
 
 | Slug (`name`) | Folder (`skills/<folder>`) | Persona / Scope | Summary |
 |---|---|---|---|
@@ -8,6 +8,7 @@ Total installed skills: **293**
 | `academy-guide` | `academy-guide` | `meta` | Look up courses, tutorials, and use cases from Claude Academy (academy.claude.com). Use ONLY when the user explicitly asks for Claude Aca... |
 | `accessibility-tester` | `accessibility-tester` | `frontend-developer` | Expert accessibility tester specializing in WCAG compliance, inclusive design, and universal access. Masters screen reader compatibility,... |
 | `ad-security-reviewer` | `ad-security-reviewer` | `security-engineer` | Active Directory security specialist analyzing identity configuration, privileged group design, delegation, authentication policies, lega... |
+| `agent-desktop` | `agent-desktop` | `agent-engineer` | Operate desktop applications on macOS, Windows and Linux through native accessibility trees, using the agent-desktop CLI. Use when an AI ... |
 | `agent-organizer` | `agent-organizer` | `agent-engineer` | Expert agent organizer specializing in multi-agent orchestration, team assembly, and workflow optimization. Masters task decomposition, a... |
 | `agentdb-semantic-vector-search` | `dnyoussef-agentdb-semantic-vector-search` | `rag-data-engineer` | Build semantic vector search systems with AgentDB for intelligent document retrieval, RAG applications, and knowledge bases using embeddi... |
 | `ai-engineer` | `ai-engineer` | `agent-engineer` | Expert AI engineer specializing in AI system design, model implementation, and production deployment. Masters multiple AI frameworks and ... |
@@ -33,8 +34,8 @@ Total installed skills: **293**
 | `brainstorming-research-ideas` | `brainstorming-research-ideas` | `research-scientist` | Guides researchers through structured ideation frameworks to discover high-impact research directions. Use when exploring new problem spa... |
 | `brand-guidelines` | `brand-guidelines` | `software-architect` | Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. ... |
 | `build-engineer` | `build-engineer` | `devops-engineer` | Expert build engineer specializing in build system optimization, compilation strategies, and developer productivity. Masters modern build... |
-| `business-analyst` | `sickn33-business-analyst` | `rag-data-engineer` | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI framew... |
 | `business-analyst` | `business-analyst` | `rag-data-engineer` | Expert business analyst specializing in requirements gathering, process improvement, and data-driven decision making. Masters stakeholder... |
+| `business-analyst` | `sickn33-business-analyst` | `rag-data-engineer` | Master modern business analysis with AI-powered analytics, real-time dashboards, and data-driven insights. Build comprehensive KPI framew... |
 | `c4-architecture` | `softaworks-c4-architecture` | `software-architect` | Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system arch... |
 | `c4-modeling` | `consiliency-c4-modeling` | `software-architect` | C4 architectural modeling for documenting software architecture. Use when creating architecture diagrams, planning new systems, communica... |
 | `canvas-design` | `canvas-design` | `software-architect` | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a ... |
@@ -65,6 +66,7 @@ Total installed skills: **293**
 | `creative-thinking-for-research` | `creative-thinking-for-research` | `research-scientist` | Applies cognitive science frameworks for creative thinking to CS and AI research ideation. Use when seeking genuinely novel research dire... |
 | `crewai-multi-agent` | `crewai` | `agent-engineer` | Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents working together on co... |
 | `csharp-developer` | `csharp-developer` | `software-developer` | Expert C# developer specializing in modern .NET development, ASP.NET Core, and cloud-native applications. Masters C# 12 features, Blazor,... |
+| `cua-driver` | `cua-driver` | `agent-engineer` | Drive a native GUI app (macOS, Windows, Linux) via the cua-driver CLI (default) or MCP server; snapshot its accessibility tree, act throu... |
 | `customer-success-manager` | `customer-success-manager` | `business-analyst` | Expert customer success manager specializing in customer retention, growth, and advocacy. Masters account health monitoring, strategic re... |
 | `dast-nuclei` | `agentsecops-dast-nuclei` | `security-engineer` | Fast, template-based vulnerability scanning using ProjectDiscovery's Nuclei with extensive community templates covering CVEs, OWASP Top 1... |
 | `data-analyst` | `data-analyst` | `data-engineer` | Expert data analyst specializing in business intelligence, data visualization, and statistical analysis. Masters SQL, Python, and BI tool... |
@@ -104,6 +106,7 @@ Total installed skills: **293**
 | `evolving-ai-agents` | `a-evolve` | `agent-engineer` | Provides guidance for automatically evolving and optimizing AI agents across any domain using LLM-driven evolution algorithms. Use when b... |
 | `experiment-tracking-swanlab` | `swanlab` | `mlops-engineer` | Provides guidance for experiment tracking with SwanLab. Use when you need open-source run tracking, local or self-hosted dashboards, and ... |
 | `faiss` | `faiss` | `rag-data-engineer` | Facebook's library for efficient similarity search and clustering of dense vectors. Supports billions of vectors, GPU acceleration, and v... |
+| `find-skills` | `find-skills` | `agent-engineer` | Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that ... |
 | `fine-tuning-openvla-oft` | `openvla-oft` | `ml-engineer` | Fine-tunes and evaluates OpenVLA-OFT and OpenVLA-OFT+ policies for robot action generation with continuous action heads, LoRA adaptation,... |
 | `fine-tuning-serving-openpi` | `openpi` | `ml-engineer` | Fine-tune and serve Physical Intelligence OpenPI models (pi0, pi0-fast, pi0.5) using JAX or PyTorch backends for robot policy inference a... |
 | `fine-tuning-with-trl` | `trl-fine-tuning` | `ml-engineer` | Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward opti... |
@@ -275,7 +278,7 @@ Total installed skills: **293**
 | `test-automator` | `test-automator` | `reliability-engineer` | Expert test automation engineer specializing in building robust test frameworks, CI/CD integration, and comprehensive test coverage. Mast... |
 | `theme-factory` | `theme-factory` | `software-architect` | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-se... |
 | `tool-design` | `sickn33-tool-design` | `software-architect` | Build tools that agents can use effectively, including architectural reduction patterns |
-| `tool-discovery` | `0xdarkmatter-tool-discovery` | `meta` | Recommend the right workspace personas, utility subagents, and skills for any task across all 19 personas and 293 installed skills. Trigg... |
+| `tool-discovery` | `0xdarkmatter-tool-discovery` | `meta` | Recommend the right workspace personas, utility subagents, and skills for any task across all 19 personas and 296 installed skills. Trigg... |
 | `tooling-engineer` | `tooling-engineer` | `software-architect` | Expert tooling engineer specializing in developer tool creation, CLI development, and productivity enhancement. Masters tool architecture... |
 | `torchforge-rl-training` | `torchforge` | `ml-engineer` | Provides guidance for PyTorch-native agentic RL using torchforge, Meta's library separating infra from algorithms. Use when you want clea... |
 | `training-llms-megatron` | `megatron-core` | `ml-engineer` | Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use when training mode... |

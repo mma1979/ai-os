@@ -8,6 +8,7 @@ $skillsDir = Join-Path $root 'skills'
 $personasDir = Join-Path $root 'personas'
 $opencodeAgents = 'C:\Users\mma_7\.config\opencode\agents'
 $skillsMirrorAgentsMd = 'D:\workspaces\skills\AGENTS.md'
+$agyPluginsDir = 'C:\Users\mma_7\.gemini\config\plugins'
 
 Write-Host '=== 1. PARSING PERSONAS & META SKILLS ==='
 $personaFiles = Get-ChildItem $personasDir -Filter '*.md' | Where-Object { $_.Name -ne 'README.md' }
@@ -163,6 +164,16 @@ if ($Sync) {
     if (Test-Path (Split-Path $skillsMirrorAgentsMd -Parent)) {
         Copy-Item (Join-Path $root 'AGENTS.md') $skillsMirrorAgentsMd -Force
         Write-Host ("  Synced AGENTS.md to " + $skillsMirrorAgentsMd)
+    }
+    $canonicalPluginsDir = Join-Path $root 'plugins'
+    if ((Test-Path $canonicalPluginsDir) -and (Test-Path $agyPluginsDir)) {
+        $pluginDirs = Get-ChildItem $canonicalPluginsDir -Directory
+        foreach ($pd in $pluginDirs) {
+            $destPlugin = Join-Path $agyPluginsDir $pd.Name
+            New-Item -ItemType Directory -Path $destPlugin -Force | Out-Null
+            Copy-Item -Path (Join-Path $pd.FullName '*') -Destination $destPlugin -Recurse -Force
+        }
+        Write-Host ("  Synced " + $pluginDirs.Count + " canonical plugin(s) to " + $agyPluginsDir)
     }
 }
 

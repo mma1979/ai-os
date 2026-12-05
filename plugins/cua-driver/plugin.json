@@ -1,0 +1,18 @@
+{
+  "name": "cua-driver",
+  "displayName": "Cua AI Desktop Control",
+  "version": "0.55.0",
+  "description": "Background desktop automation and computer-use driver for AI agents via Model Context Protocol (MCP) and accessibility trees.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use Cua Driver to open Notepad in the background and write a haiku",
+    "Inspect the accessibility tree and windows of running desktop applications",
+    "Capture a window screenshot and click a UI control without stealing focus"
+  ],
+  "author": {
+    "name": "Cua AI",
+    "url": "https://cua.ai"
+  },
+  "homepage": "https://cua.ai/docs/cua-driver",
+  "repository": "https://github.com/trycua/cua"
+}

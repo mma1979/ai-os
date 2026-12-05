@@ -20,7 +20,7 @@ completion.
 `evolving-ai-agents` (`a-evolve`), `claude-api`
 
 ### Harnesses, MCP & skill engineering
-`harness-creator`, `mcp-builder`, `skill-creator`
+`harness-creator`, `mcp-builder`, `skill-creator`, `cua-driver`, `agent-desktop`, `find-skills`
 
 ### Prompting & structured output
 `senior-prompt-engineer` (`alirezarezvani-senior-prompt-engineer`),
