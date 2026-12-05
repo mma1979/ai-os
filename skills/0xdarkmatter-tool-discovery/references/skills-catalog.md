@@ -112,7 +112,7 @@ Total installed skills: **296**
 | `fine-tuning-with-trl` | `trl-fine-tuning` | `ml-engineer` | Fine-tune LLMs using reinforcement learning with TRL - SFT for instruction tuning, DPO for preference alignment, PPO/GRPO for reward opti... |
 | `fintech-engineer` | `fintech-engineer` | `business-analyst` | Expert fintech engineer specializing in financial systems, regulatory compliance, and secure transaction processing. Masters banking inte... |
 | `flutter-expert` | `flutter-expert` | `frontend-developer` | Expert Flutter specialist mastering Flutter 3+ with modern architecture patterns. Specializes in cross-platform development, custom anima... |
-| `frontend-design` | `frontend-design` | `software-architect` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, ty... |
+| `frontend-design` | `frontend-design` | `frontend-developer` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, ty... |
 | `frontend-developer` | `frontend-developer` | `frontend-developer` | Expert UI engineer focused on crafting robust, scalable frontend solutions. Builds high-quality React components prioritizing maintainabi... |
 | `fullstack-developer` | `fullstack-developer` | `frontend-developer` | End-to-end feature owner with expertise across the entire stack. Delivers complete solutions from database to UI with focus on seamless i... |
 | `game-developer` | `game-developer` | `software-developer` | Expert game developer specializing in game engine programming, graphics optimization, and multiplayer systems. Masters game design patter... |
@@ -290,8 +290,8 @@ Total installed skills: **296**
 | `ux-researcher` | `ux-researcher` | `frontend-developer` | Expert UX researcher specializing in user insights, usability testing, and data-driven design decisions. Masters qualitative and quantita... |
 | `verl-rl-training` | `verl` | `ml-engineer` | Provides guidance for training LLMs with reinforcement learning using verl (Volcano Engine RL). Use when implementing RLHF, GRPO, PPO, or... |
 | `vue-expert` | `vue-expert` | `frontend-developer` | Expert Vue specialist mastering Vue 3 with Composition API and ecosystem. Specializes in reactivity system, performance optimization, Nux... |
-| `web-artifacts-builder` | `web-artifacts-builder` | `software-architect` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind C... |
-| `webapp-testing` | `webapp-testing` | `software-architect` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI... |
+| `web-artifacts-builder` | `web-artifacts-builder` | `frontend-developer` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind C... |
+| `webapp-testing` | `webapp-testing` | `reliability-engineer` | Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI... |
 | `websocket-engineer` | `websocket-engineer` | `software-developer` | Real-time communication specialist implementing scalable WebSocket architectures. Masters bidirectional protocols, event-driven systems, ... |
 | `weights-and-biases` | `weights-and-biases` | `mlops-engineer` | Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, and manage model regi... |
 | `whisper` | `whisper` | `ml-engineer` | OpenAI's general-purpose speech recognition model. Supports 99 languages, transcription, translation to English, and language identificat... |

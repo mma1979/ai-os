@@ -21,16 +21,16 @@ pwsh -NoProfile -File D:\workspaces\agents\scripts\validate-workspace.ps1 -Sync
 | `mlops-engineer` | Tracking, cloud GPU, eval harnesses, data curation, ML platform | 13 |
 | `rag-data-engineer` | Retrieval, vector DBs, semantic memory (`leann-memory`), embeddings, tokenizers, search | 12 |
 | `agent-engineer` | Agents, prompting, structured output, Claude/Gemini APIs, MCP servers, LLM tracing, harnesses, multi-agent orchestration | 34 |
-| `software-architect` | System design, backend/API contracts, diagrams, tool/plan design, review & refactoring, docs, Playwright E2E | 34 |
+| `software-architect` | System design, backend/API contracts, diagrams, tool/plan design, review & refactoring, docs, branded artifacts | 31 |
 | `research-scientist` | Ideation, papers, figures, posters, talks, ARA artifacts | 12 |
 | `security-engineer` | SAST/DAST/SCA, LLM guardrails, audit & offensive testing | 12 |
-| `devops-engineer` | Cloud, IaC, CI/CD, incidents, runbooks, build & release | 15 |
+| `devops-engineer` | Cloud, IaC, CI/CD, operational runbooks, build & release | 15 |
 | `software-developer` | Application code in any language/framework, data access, embedded/game/IoT | 29 |
-| `frontend-developer` | Web/mobile/desktop UI, design systems, UX, accessibility | 13 |
+| `frontend-developer` | Web/mobile/desktop UI, frontend design, design systems, UX, accessibility | 15 |
 | `data-engineer` | Pipelines, ETL, analytics SQL, data science, database administration | 7 |
 | `business-analyst` | Market/product/process/quant analysis, AI analytics, GTM, legal & fintech advisory | 18 |
 | `windows-automation` | PowerShell scripting, Windows/AD/M365 administration, IT ops routing | 8 |
-| `reliability-engineer` | SLOs, performance, chaos, incidents, QA & test automation | 9 |
+| `reliability-engineer` | SLOs, performance, chaos, incidents, QA, Playwright E2E & test automation | 10 |
 
 ## Utility Subagents (5)
 
@@ -109,7 +109,7 @@ LLM API integrations: `gemini-api-cli`, `gemini-api-dev`, `gemini-live-api-dev`,
 `gemini-omni-flash-api`, `google-file-api-expert`, `mcp-developer`,
 `prompt-engineer`, `ai-engineer`
 
-### software-architect (34)
+### software-architect (31)
 Architecture: `senior-architect` (`davila7-senior-architect`),
 `software-architecture` (`sickn33-software-architecture`),
 `c4-architecture` (`softaworks-c4-architecture`), `c4-modeling` (`consiliency-c4-modeling`),
@@ -118,9 +118,8 @@ Backend/API: `senior-backend` (`alirezarezvani-senior-backend`),
 `sop-api-development` (`dnyoussef-sop-api-development`)
 Tools/workflows: `cli-design-expert` (`dammianmiller-cli-design-expert`),
 `tool-design` (`sickn33-tool-design`), `writing-plans`
-Frontend, creative & verification: `frontend-design`, `web-artifacts-builder`,
-`webapp-testing`, `teardown`, `theme-factory`, `canvas-design`, `algorithmic-art`,
-`brand-guidelines`, `slack-gif-creator`
+Brand & creative artifacts: `teardown`, `theme-factory`, `canvas-design`,
+`algorithmic-art`, `brand-guidelines`, `slack-gif-creator`
 API & documentation: `api-designer`, `api-documenter`,
 `api-auditor` (`basic-sample-api-auditor`), `documentation-engineer`,
 `technical-writer`
@@ -169,12 +168,13 @@ Data access & protocols: `sql-pro`, `postgres-pro`, `graphql-architect`,
 `websocket-engineer`
 Edge/games/embedded: `game-developer`, `embedded-systems`, `iot-engineer`
 
-### frontend-developer (13)
+### frontend-developer (15)
 Web: `angular-architect`, `react-specialist`, `vue-expert`, `nextjs-developer`,
 `frontend-developer`, `fullstack-developer`
 Mobile & desktop: `mobile-app-developer`, `mobile-developer`, `flutter-expert`,
 `electron-pro`
-Design & UX: `ui-designer`, `ux-researcher`, `accessibility-tester`
+Design & UX: `frontend-design`, `web-artifacts-builder`, `ui-designer`,
+`ux-researcher`, `accessibility-tester`
 
 ### data-engineer (7)
 Pipelines: `data-engineer`, `data-engineer-2` (`data-engineer-pro`)
@@ -197,11 +197,11 @@ PowerShell: `powershell-5.1-expert`, `powershell-7-expert`,
 `powershell-ui-architect`
 Administration: `windows-infra-admin`, `m365-admin`, `it-ops-orchestrator`
 
-### reliability-engineer (9)
+### reliability-engineer (10)
 Reliability & incidents: `sre-engineer`, `chaos-engineer`,
 `incident-responder`, `devops-incident-responder`, `error-detective`
 Performance: `performance-engineer`, `performance-monitor`
-Quality & testing: `qa-expert`, `test-automator`
+Quality & testing: `qa-expert`, `test-automator`, `webapp-testing`
 
 ## Meta skills (20 — not persona-bound)
 

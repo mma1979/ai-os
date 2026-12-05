@@ -40,5 +40,5 @@ numbers, and an actionable recommendation.
 ## Rules
 - Load matching skill before deep work (resolve folder name in parens or via `personas/skill-index.json`).
 - Report: recommendation, evidence, assumptions, numbers with sources.
-- Data pipelines/SQL → `data-engineer`; KPI dashboards on retrieved data →
+- Data pipelines/SQL → `data-engineer`; RAG/vector retrieval →
   `rag-data-engineer`; implementation → `software-developer`.

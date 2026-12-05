@@ -22,7 +22,8 @@ design-system implementation, accessibility, and the UX research behind them.
 `mobile-app-developer`, `mobile-developer`, `flutter-expert`, `electron-pro`
 
 ### Design & UX
-`ui-designer`, `ux-researcher`, `accessibility-tester`
+`frontend-design`, `web-artifacts-builder`, `ui-designer`, `ux-researcher`,
+`accessibility-tester`
 
 ## When to spawn
 - Build or refactor browser UI components and pages
@@ -33,6 +34,6 @@ design-system implementation, accessibility, and the UX research behind them.
 ## Rules
 - Load matching skill before deep work (resolve folder name in parens or via `personas/skill-index.json`).
 - Report: components touched, a11y/UX checks, screenshots or DOM evidence.
-- API/backend contracts → `software-architect`; server-side code →
-  `software-developer`; branded artifacts (slides/posters/brand) →
-  `software-architect`.
+- API/backend contracts & branded artifacts → `software-architect`;
+  server-side code → `software-developer`; E2E test suites & QA →
+  `reliability-engineer`.

@@ -44,16 +44,16 @@ Route every non-trivial task through a domain persona or utility subagent.
 | Experiment tracking (W&B/MLflow), cloud GPU (Modal/SkyPilot), benchmark evals, data curation | `mlops-engineer` |
 | RAG pipelines, vector DBs, embeddings, tokenizers, semantic memory (`leann-memory`), search | `rag-data-engineer` |
 | Agents, prompts, structured output, Claude/Gemini APIs, MCP servers (`mcp-builder`), tracing, harnesses (`harness-creator`), multi-agent orchestration | `agent-engineer` |
-| System design, C4/Mermaid diagrams, backend/API, CLI/tool design, plans, code review & refactoring, API/technical docs, Playwright testing | `software-architect` |
+| System design, C4/Mermaid diagrams, backend/API contracts, CLI/tool design, plans, code review & refactoring, API/technical docs, branded artifacts | `software-architect` |
 | Research ideation, hypotheses, autonomous loops, ML/systems papers, plots, posters, talks, ARA artifacts | `research-scientist` |
 | Vulnerability scanning (Semgrep SAST, Nuclei DAST, Trivy SCA), LLM guardrails & safety filters, audit & penetration testing | `security-engineer` |
-| Cloud infra, Kubernetes, Terraform, CI/CD pipelines, incident response, runbooks, DORA reporting, build & release | `devops-engineer` |
+| Cloud infra, Kubernetes, Terraform, CI/CD pipelines, operational runbooks, DORA reporting, build & release | `devops-engineer` |
 | Application code in any language/framework (Python/Go/Rust/C#/Java/Kotlin/Swift/PHP…), DB access, GraphQL, embedded/game/IoT | `software-developer` |
-| Web/mobile/desktop UI (React/Angular/Vue/Next/Flutter), design systems, UX research, accessibility | `frontend-developer` |
+| Web/mobile/desktop UI (React/Angular/Vue/Next/Flutter), frontend design, design systems, UX research, accessibility | `frontend-developer` |
 | Data pipelines, ETL/ELT, analytics SQL, data science, database administration | `data-engineer` |
 | Market/product/quant analysis, AI business analytics, GTM/SEO, project delivery, legal & fintech advisory | `business-analyst` |
 | PowerShell 5.1/7 automation, Windows/AD/GPO/M365 administration, IT ops routing | `windows-automation` |
-| SLOs, performance & load testing, chaos engineering, incident response, QA & test automation | `reliability-engineer` |
+| SLOs, performance & load testing, chaos engineering, incident response & postmortems, QA, Playwright E2E & test automation | `reliability-engineer` |
 
 ### 2.2 Utility Subagents (5 — Token-Efficient Delegation)
 
@@ -72,6 +72,7 @@ Route every non-trivial task through a domain persona or utility subagent.
 - **Review & Compression**: `open-code-review`, `open-code-review-delegate`, `cavecrew`, `caveman`, `caveman-commit`, `caveman-compress`, `caveman-help`, `caveman-review`, `caveman-stats`.
 - **Documents & Comms**: `docx`, `pdf`, `pptx`, `xlsx`, `doc-coauthoring`, `internal-comms`.
 - **Opt-In Prompts (Explicit Request Only)**: `discernment-nudge`, `academy-guide`.
+- **Meta-Skill Conflict Reconciliation**: `brainstorming` respects §1's single-batch clarification gate by default (enter multi-turn design exploration only when the user opts in) and resolves `writing-plans` to `~/.agents/skills/writing-plans/SKILL.md`; `caveman*` modes never strip required `SUMMARY.md`, Verification Receipt, or security/destructive-op warnings.
 
 ### 2.4 Activation & Handoff Protocol
 

@@ -23,13 +23,13 @@ regressions before users do.
 `performance-engineer`, `performance-monitor`
 
 ### Quality & testing
-`qa-expert`, `test-automator`
+`qa-expert`, `test-automator`, `webapp-testing`
 
 ## When to spawn
 - Define SLOs/SLIs, error budgets, and capacity plans
 - Load-test, profile, and fix latency/throughput regressions
 - Run chaos experiments; lead incident diagnosis and postmortems
-- Build or maintain automated test suites and QA strategy
+- Build or maintain automated test suites, Playwright E2E checks (`webapp-testing`), and QA strategy
 
 ## Rules
 - Load matching skill before deep work (resolve folder name in parens or via `personas/skill-index.json`).

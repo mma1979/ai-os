@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:54:45Z",
+  "generated_at": "2026-12-05T13:58:14Z",
   "total_skills": 296,
   "skills": [
     {
@@ -1128,7 +1128,7 @@
       "folder": "frontend-design",
       "path": "skills/frontend-design/SKILL.md",
       "personas": [
-        "software-architect"
+        "frontend-developer"
       ],
       "lines": 71,
       "summary": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, ty..."
@@ -2868,7 +2868,7 @@
       "folder": "web-artifacts-builder",
       "path": "skills/web-artifacts-builder/SKILL.md",
       "personas": [
-        "software-architect"
+        "frontend-developer"
       ],
       "lines": 74,
       "summary": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind C..."
@@ -2878,7 +2878,7 @@
       "folder": "webapp-testing",
       "path": "skills/webapp-testing/SKILL.md",
       "personas": [
-        "software-architect"
+        "reliability-engineer"
       ],
       "lines": 96,
       "summary": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI..."

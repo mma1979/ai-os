@@ -51,6 +51,16 @@
         "FEAT-004"
       ],
       "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync && node skills/harness-creator/scripts/validate-harness.mjs --target ."
+    },
+    {
+      "id": "FEAT-006",
+      "name": "Phase 2 Persona Boundary, Handoff & Meta-Skill Reconciliation",
+      "description": "Move frontend-design and web-artifacts-builder to frontend-developer, webapp-testing to reliability-engineer, update stale handoff targets across software-architect, devops-engineer, frontend-developer, and business-analyst, fix brainstorming superpowers:writing-plans reference, and add meta-skill conflict reconciliation to AGENTS.md.",
+      "status": "completed",
+      "dependencies": [
+        "FEAT-005"
+      ],
+      "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync && node skills/harness-creator/scripts/validate-harness.mjs --target ."
     }
   ]
 }
