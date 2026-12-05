@@ -3,8 +3,8 @@ set -e
 
 echo "=== Harness Initialization & Workspace Verification ==="
 
-echo "=== Running Workspace Skill & Persona Validator (lint/compile/check) ==="
-pwsh -NoProfile -File scripts/validate-workspace.ps1
+echo "=== Running Workspace Skill & Persona Validator (read-only lint/check) ==="
+pwsh -NoProfile -File scripts/validate-workspace.ps1 -Check
 
 echo "=== Running Harness 5-Subsystem Validator (test) ==="
 node skills/harness-creator/scripts/validate-harness.mjs --target .

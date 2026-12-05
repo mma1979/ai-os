@@ -71,6 +71,16 @@
         "FEAT-006"
       ],
       "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync && node skills/harness-creator/scripts/validate-harness.mjs --target ."
+    },
+    {
+      "id": "FEAT-008",
+      "name": "Phase 4 Workspace Validator CI Hardening & Read-Only -Check Mode",
+      "description": "Upgrade scripts/validate-workspace.ps1 with strictly read-only -Check mode, reverse-mapping validation (persona -> disk), handoff target & duplicate validation, persona-name collision checks, description length budget enforcement (<=220 chars), large SKILL.md warnings, duplicate ~/.gemini/AGENTS.md detection, and global instruction mirror drift checks; update init.sh to invoke -Check.",
+      "status": "completed",
+      "dependencies": [
+        "FEAT-007"
+      ],
+      "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Check && node skills/harness-creator/scripts/validate-harness.mjs --target ."
     }
   ]
 }

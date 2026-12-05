@@ -1,16 +1,13 @@
 # Session Handoff Template
 
-- **Last Updated**: `2026-12-05T14:04:00Z`
-- **Current Objective**: Maintain 100% skill/persona routing integrity (269/269 active skills, 0 slug collisions, 0 persona-name collisions, ~11.3k-token description budget), unified global instruction mirrors, and 100/100 harness health across `D:\workspaces\agents`.
-- **Recommended Next Step**: Start Phase 4 (`FEAT-008`: harden `scripts/validate-workspace.ps1` with `-Check` dry-run, reverse-mapping, handoff, budget, and mirror-drift checks) per `outputs/20261205T133300Z_c4fd8f80_v1/AUDIT_REPORT.md`.
+- **Last Updated**: `2026-12-05T14:06:00Z`
+- **Current Objective**: All 4 phases of the `~/.agents` governance, persona, skill-budget, and CI-validator remediation (`FEAT-005` … `FEAT-008`) are complete.
+- **Recommended Next Step**: Use `pwsh -NoProfile -File scripts/validate-workspace.ps1 -Check` for read-only CI checks and `-Sync` after editing `AGENTS.md`, `personas/`, or `skills/`.
 
 ## Files Modified in Latest Session
-- `archive/skills/*` + `archive/README.md` (27 archived redundant/colliding skills)
-- `personas/*.md`, `personas/README.md`, `personas/skill-index.json`
-- `skills/*/SKILL.md` (232 descriptions trimmed to ≤200 chars)
-- `skills/claude-api/SKILL.md`, `skills/claude-api/shared/current-models.md`, `skills/claude-api/shared/quick-reference.md`
-- `skills/chakshugautam-context-optimization/SKILL.md`
-- `feature_list.json` (`FEAT-007`), `progress.md`, `session-handoff.md`
+- `scripts/validate-workspace.ps1` (added `-Check` mode, reverse-mapping, handoff validation, persona-name collision check, description budget enforcement, large-body warnings, duplicate `~/.gemini/AGENTS.md` check, and mirror drift detection)
+- `init.sh` (switched to `-Check` for read-only startup verification)
+- `feature_list.json` (`FEAT-008`), `progress.md`, `session-handoff.md`
 
 ## Blockers
 - None.
@@ -18,4 +15,4 @@
 ## Next Session Startup Checklist
 1. Read `AGENTS.md` and `progress.md`.
 2. Check `feature_list.json` for active or pending features.
-3. Run `pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync` and `node skills/harness-creator/scripts/validate-harness.mjs --target .` before and after changes.
+3. Run `pwsh -NoProfile -File scripts/validate-workspace.ps1 -Check` (or `./init.sh`) and `node skills/harness-creator/scripts/validate-harness.mjs --target .`.
