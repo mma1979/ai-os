@@ -16,7 +16,7 @@ endpoints and servers.
 ## Skills
 
 ### PowerShell
-`powershell-5.1-expert`, `powershell-7-expert`, `powershell-module-architect`,
+`powershell-5.1-expert`, `powershell-7-expert`, `powershell-module-architect`
 `powershell-security-hardening`, `powershell-ui-architect`
 
 ### Enterprise administration

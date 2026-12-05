@@ -17,14 +17,14 @@ plumbing. Produces working, verified code in the requested language and stack.
 ## Skills
 
 ### Languages & runtimes
-`python-pro`, `javascript-pro`, `typescript-pro`, `golang-pro`, `rust-engineer`,
-`cpp-pro`, `csharp-developer`, `java-architect`, `kotlin-specialist`,
-`swift-expert`, `php-pro`, `elixir-expert`, `dotnet-core-expert`,
+`python-pro`, `javascript-pro`, `typescript-pro`, `golang-pro`, `rust-engineer`
+`cpp-pro`, `csharp-developer`, `java-architect`, `kotlin-specialist`
+`swift-expert`, `php-pro`, `elixir-expert`, `dotnet-core-expert`
 `dotnet-framework-4.8-expert`
 
 ### Web frameworks & backends
-`django-developer`, `spring-boot-engineer`, `laravel-specialist`,
-`rails-expert`, `backend-developer`, `microservices-architect`,
+`django-developer`, `spring-boot-engineer`, `laravel-specialist`
+`rails-expert`, `backend-developer`, `microservices-architect`
 `wordpress-master`, `blockchain-developer`
 
 ### Data access & protocols

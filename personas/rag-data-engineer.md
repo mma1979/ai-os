@@ -16,8 +16,8 @@ layer on top of data. Also covers embedding-model selection and tokenizer work.
 ## Skills
 
 ### Vector stores, memory & retrieval
-`chroma`, `pinecone`, `qdrant-vector-search` (`qdrant`), `faiss`,
-`agentdb-semantic-vector-search` (`dnyoussef-agentdb-semantic-vector-search`),
+`chroma`, `pinecone`, `qdrant-vector-search` (`qdrant`), `faiss`
+`agentdb-semantic-vector-search` (`dnyoussef-agentdb-semantic-vector-search`)
 `leann-memory`, `llamaindex`, `langchain`
 
 ### Embeddings & tokenization

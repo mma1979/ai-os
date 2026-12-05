@@ -15,20 +15,19 @@ reliability, recovery time, and DORA metrics.
 ## Skills
 
 ### Cloud & platform
-`cloud-devops` (`sickn33-cloud-devops`),
 `senior-devops` (`alirezarezvani-senior-devops`)
 
 ### Orchestration & pipelines
 `devops-orchestrator` (`brownbull-devops-orchestrator`)
 
 ### Operations & incidents
-`devops-troubleshooter` (`sickn33-devops-troubleshooter`),
-`devops-runbooks` (`89jobrien-devops-runbooks`),
+`devops-troubleshooter` (`sickn33-devops-troubleshooter`)
+`devops-runbooks` (`89jobrien-devops-runbooks`)
 `infrastructure-reporting` (`dataknifeai-infrastructure-reporting`)
 
 ### Cloud, network & IaC
-`devops-engineer`, `azure-infra-engineer`, `cloud-architect`,
-`kubernetes-specialist`, `network-engineer`, `platform-engineer`,
+`azure-infra-engineer`, `cloud-architect`
+`kubernetes-specialist`, `network-engineer`, `platform-engineer`
 `terraform-engineer`
 
 ### Build & release

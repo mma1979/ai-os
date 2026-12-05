@@ -15,10 +15,10 @@ freshness, and query performance.
 ## Skills
 
 ### Pipelines & transformation
-`data-engineer`, `data-engineer-2` (`data-engineer-pro`)
+`data-engineer-2` (`data-engineer-pro`)
 
 ### Analytics & data science
-`data-analyst`, `data-scientist`, `data-researcher`
+`data-analyst`, `data-scientist`
 
 ### Databases & administration
 `database-administrator`, `database-optimizer`

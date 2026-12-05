@@ -1,9 +1,6 @@
 ---
 name: leann-memory
-description: >
-  High-performance local semantic search and memory index (97% storage compression)
-  using leann-core. Use when indexing or searching local notes, markdown memories,
-  past decisions, or document corpora with local sentence-transformers embeddings.
+description: "High-performance local semantic search and memory index (97% storage compression) using leann-core. Use when indexing or searching local notes, markdown memories, past decisions, or document corpora."
 ---
 
 # LEANN Memory Search

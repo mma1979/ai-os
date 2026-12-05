@@ -1,9 +1,6 @@
 ---
 name: discernment-nudge
-description: >
-  Generate 2-3 critical-thinking follow-up questions to stress-test assumptions,
-  fact-check claims, and surface missing context in a proposal or analysis.
-  Use ONLY when the user explicitly requests a discernment check or reflection prompts.
+description: "Generate 2-3 critical-thinking follow-up questions to stress-test assumptions, fact-check claims, and surface missing context in a proposal or analysis."
 license: Complete terms in LICENSE.txt
 ---
 

@@ -15,32 +15,30 @@ stable. Produces designs and diagrams before code when the blast radius is large
 ## Skills
 
 ### Architecture & documentation
-`senior-architect` (`davila7-senior-architect`),
-`software-architecture` (`sickn33-software-architecture`),
-`c4-architecture` (`softaworks-c4-architecture`),
-`c4-modeling` (`consiliency-c4-modeling`),
+`senior-architect` (`davila7-senior-architect`)
+`c4-architecture` (`softaworks-c4-architecture`)
 `mermaid-diagrams` (`softaworks-mermaid-diagrams`)
 
 ### Backend & API design
-`senior-backend` (`alirezarezvani-senior-backend`),
+`senior-backend` (`alirezarezvani-senior-backend`)
 `sop-api-development` (`dnyoussef-sop-api-development`)
 
 ### Design of tools & workflows
-`cli-design-expert` (`dammianmiller-cli-design-expert`),
+`cli-design-expert` (`dammianmiller-cli-design-expert`)
 `tool-design` (`sickn33-tool-design`), `writing-plans`
 
 ### Brand & creative artifacts
-`teardown`, `theme-factory`, `canvas-design`, `algorithmic-art`,
+`teardown`, `theme-factory`, `canvas-design`, `algorithmic-art`
 `brand-guidelines`, `slack-gif-creator`
 
 ### API & technical documentation
-`api-designer`, `api-documenter`, `api-auditor` (`basic-sample-api-auditor`),
-`documentation-engineer`, `technical-writer`
+`api-designer`, `api-documenter`, `api-auditor` (`basic-sample-api-auditor`)
+`documentation-engineer`
 
 ### Review, refactoring & developer tooling
-`architect-reviewer`, `code-reviewer`, `refactoring-specialist`,
-`legacy-modernizer`, `debugger`, `dependency-manager`, `dx-optimizer`,
-`tooling-engineer`, `cli-developer`, `git-workflow-manager`
+`refactoring-specialist`
+`legacy-modernizer`, `debugger`, `dependency-manager`, `dx-optimizer`
+`tooling-engineer`, `git-workflow-manager`
 
 ## When to spawn
 - Design a system/service; choose patterns, stores, boundaries

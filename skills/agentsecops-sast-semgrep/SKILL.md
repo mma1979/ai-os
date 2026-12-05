@@ -1,13 +1,6 @@
 ---
 name: sast-semgrep
-description: >
-  Static application security testing (SAST) using Semgrep for vulnerability detection,
-  security code review, and secure coding guidance with OWASP and CWE framework mapping.
-  Use when: (1) Scanning code for security vulnerabilities across multiple languages,
-  (2) Performing security code reviews with pattern-based detection, (3) Integrating
-  SAST checks into CI/CD pipelines, (4) Providing remediation guidance with OWASP Top 10
-  and CWE mappings, (5) Creating custom security rules for organization-specific patterns,
-  (6) Analyzing dependencies for known vulnerabilities.
+description: "Static application security testing (SAST) using Semgrep for vulnerability detection, security code review, and secure coding guidance with OWASP and CWE framework mapping."
 version: 0.1.0
 maintainer: SirAppSec
 category: appsec

@@ -16,7 +16,7 @@ numbers, and an actionable recommendation.
 ## Skills
 
 ### Business & AI analytics
-`business-analyst`, `ai-business-analytics` (`sickn33-business-analyst`)
+`ai-business-analytics` (`sickn33-business-analyst`)
 
 ### Market & trend research
 `market-researcher`, `competitive-analyst`, `trend-analyst`, `research-analyst`
@@ -28,7 +28,7 @@ numbers, and an actionable recommendation.
 `quant-analyst`, `risk-manager`, `fintech-engineer`, `payment-integration`
 
 ### Go-to-market & advisory
-`sales-engineer`, `seo-specialist`, `content-marketer`,
+`sales-engineer`, `seo-specialist`, `content-marketer`
 `customer-success-manager`, `legal-advisor`
 
 ## When to spawn

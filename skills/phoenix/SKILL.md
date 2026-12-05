@@ -1,6 +1,6 @@
 ---
 name: phoenix-observability
-description: Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM applications with detailed traces, running evaluations on datasets, or monitoring production AI systems with real-time insights.
+description: "Open-source AI observability platform for LLM tracing, evaluation, and monitoring. Use when debugging LLM applications with detailed traces, running evaluations on datasets, or monitoring production."
 version: 1.0.0
 author: Orchestra Research
 license: MIT

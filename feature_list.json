@@ -61,6 +61,16 @@
         "FEAT-005"
       ],
       "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync && node skills/harness-creator/scripts/validate-harness.mjs --target ."
+    },
+    {
+      "id": "FEAT-007",
+      "name": "Phase 3 Skill Catalog Pruning & Context-Budget Optimization",
+      "description": "Reversibly archive 27 redundant/persona-colliding role-prompt skills to archive/skills/ (296 -> 269 active skills, 0 persona-name collisions), trim 232 skill frontmatter descriptions to <=200 chars (82.4k -> 45.4k chars, ~45% catalog token reduction), split claude-api/SKILL.md (104 KB -> 48.7 KB router + shared/ references), and fix broken sibling references in chakshugautam-context-optimization/SKILL.md.",
+      "status": "completed",
+      "dependencies": [
+        "FEAT-006"
+      ],
+      "verification": "pwsh -NoProfile -File scripts/validate-workspace.ps1 -Sync && node skills/harness-creator/scripts/validate-harness.mjs --target ."
     }
   ]
 }

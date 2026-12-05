@@ -1,9 +1,6 @@
 ---
 name: academy-guide
-description: >
-  Look up courses, tutorials, and use cases from Claude Academy (academy.claude.com).
-  Use ONLY when the user explicitly asks for Claude Academy learning resources,
-  onboarding courses, or training links. Never invoke automatically on coding or research tasks.
+description: "Look up courses, tutorials, and use cases from Claude Academy (academy.claude.com). Use ONLY when the user explicitly asks for Claude Academy learning resources, onboarding courses, or training."
 license: Complete terms in LICENSE.txt
 ---
 

@@ -15,24 +15,21 @@ reproducibility and observability as requirements, not nice-to-haves.
 ## Skills
 
 ### Experiment tracking & reporting
-`weights-and-biases`, `mlflow`, `tensorboard`,
+`weights-and-biases`, `mlflow`, `tensorboard`
 `experiment-tracking-swanlab` (`swanlab`)
 
 ### Cloud & compute
-`modal-serverless-gpu` (`modal`),
-`skypilot-multi-cloud-orchestration` (`skypilot`),
+`modal-serverless-gpu` (`modal`)
+`skypilot-multi-cloud-orchestration` (`skypilot`)
 `lambda-labs-gpu-cloud` (`lambda-labs`), `ray-data`
 
 ### Evaluation
-`evaluating-llms-harness` (`lm-evaluation-harness`),
-`evaluating-code-models` (`bigcode-evaluation-harness`),
+`evaluating-llms-harness` (`lm-evaluation-harness`)
+`evaluating-code-models` (`bigcode-evaluation-harness`)
 `nemo-evaluator-sdk` (`nemo-evaluator`)
 
 ### Data curation
 `nemo-curator`
-
-### ML platform
-`mlops-engineer`
 
 ## When to spawn
 - Stand up run tracking / model registry / reproducible pipeline

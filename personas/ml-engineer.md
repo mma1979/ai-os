@@ -16,37 +16,37 @@ and reporting numbers over prose.
 ## Skills
 
 ### Training frameworks & fine-tuning
-`axolotl`, `llama-factory`, `peft-fine-tuning` (`peft`), `unsloth`,
-`fine-tuning-with-trl` (`trl-fine-tuning`), `grpo-rl-training`,
-`simpo-training` (`simpo`), `verl-rl-training` (`verl`),
-`openrlhf-training` (`openrlhf`), `slime-rl-training` (`slime`),
-`miles-rl-training` (`miles`), `torchforge-rl-training` (`torchforge`),
-`senior-ml-engineer` (`davila7-senior-ml-engineer`),
+`axolotl`, `llama-factory`, `peft-fine-tuning` (`peft`), `unsloth`
+`fine-tuning-with-trl` (`trl-fine-tuning`), `grpo-rl-training`
+`simpo-training` (`simpo`), `verl-rl-training` (`verl`)
+`openrlhf-training` (`openrlhf`), `slime-rl-training` (`slime`)
+`miles-rl-training` (`miles`), `torchforge-rl-training` (`torchforge`)
+`senior-ml-engineer` (`davila7-senior-ml-engineer`)
 `implementing-llms-litgpt` (`litgpt`), `nanogpt`
 
 ### Distributed & training infrastructure
-`deepspeed`, `training-llms-megatron` (`megatron-core`), `moe-training`,
-`distributed-llm-pretraining-torchtitan` (`torchtitan`), `pytorch-fsdp2`,
-`pytorch-lightning`, `huggingface-accelerate` (`accelerate`), `ray-train`,
+`deepspeed`, `training-llms-megatron` (`megatron-core`), `moe-training`
+`distributed-llm-pretraining-torchtitan` (`torchtitan`), `pytorch-fsdp2`
+`pytorch-lightning`, `huggingface-accelerate` (`accelerate`), `ray-train`
 `ml-training-recipes`, `optimizing-attention-flash` (`flash-attention`)
 
 ### Multimodal & robotics
-`whisper`, `audiocraft-audio-generation` (`audiocraft`),
-`blip-2-vision-language` (`blip-2`), `llava`, `clip`,
-`stable-diffusion-image-generation` (`stable-diffusion`),
-`segment-anything-model` (`segment-anything`),
-`fine-tuning-openvla-oft` (`openvla-oft`),
-`fine-tuning-serving-openpi` (`openpi`),
+`whisper`, `audiocraft-audio-generation` (`audiocraft`)
+`blip-2-vision-language` (`blip-2`), `llava`, `clip`
+`stable-diffusion-image-generation` (`stable-diffusion`)
+`segment-anything-model` (`segment-anything`)
+`fine-tuning-openvla-oft` (`openvla-oft`)
+`fine-tuning-serving-openpi` (`openpi`)
 `evaluating-cosmos-policy` (`cosmos-policy`)
 
 ### Interpretability & model internals
-`transformer-lens-interpretability` (`transformer-lens`),
-`nnsight-remote-interpretability` (`nnsight`),
-`pyvene-interventions` (`pyvene`),
+`transformer-lens-interpretability` (`transformer-lens`)
+`nnsight-remote-interpretability` (`nnsight`)
+`pyvene-interventions` (`pyvene`)
 `sparse-autoencoder-training` (`saelens`)
 
 ### Production ML & NLP engineering
-`ml-engineer`, `machine-learning-engineer`, `nlp-engineer`
+`nlp-engineer`
 
 ## When to spawn
 - Fine-tune / train / distill a model, pick hyperparameters, fix loss curves

@@ -16,8 +16,8 @@ regressions before users do.
 ## Skills
 
 ### Reliability & incidents
-`sre-engineer`, `chaos-engineer`, `incident-responder`,
-`devops-incident-responder`, `error-detective`
+`sre-engineer`, `chaos-engineer`, `incident-responder`
+`error-detective`
 
 ### Performance & capacity
 `performance-engineer`, `performance-monitor`

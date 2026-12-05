@@ -1,6 +1,6 @@
 ---
 name: autogpt-agents
-description: Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents, deploying persistent autonomous agents, or building complex multi-step AI automation systems.
+description: "Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents, deploying persistent autonomous agents, or building complex multi-step AI."
 version: 1.0.0
 author: Orchestra Research
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: blip-2-vision-language
-description: Vision-language pre-training framework bridging frozen image encoders and LLMs. Use when you need image captioning, visual question answering, image-text retrieval, or multimodal chat with state-of-the-art zero-shot performance.
+description: "Vision-language pre-training framework bridging frozen image encoders and LLMs. Use when you need image captioning, visual question answering, image-text retrieval, or multimodal chat with."
 version: 1.0.0
 author: Orchestra Research
 license: MIT

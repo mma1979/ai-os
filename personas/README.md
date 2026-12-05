@@ -1,6 +1,6 @@
 # Personas
 
-Skill library grouped into **15 domain personas** + **5 utility subagents** + **20 meta-skills** (covering all 296 installed skill folders). Each persona = one `.md` agent file with frontmatter (`name`, `description`) + skill roster + operating rules.
+Skill library grouped into **15 domain personas** + **5 utility subagents** + **20 meta-skills** (covering all 269 installed skill folders). Each persona = one `.md` agent file with frontmatter (`name`, `description`) + skill roster + operating rules.
 
 **Source of truth:** `D:\workspaces\agents\personas\` (symlinked at `C:\Users\mma_7\.agents\personas\`)
 **Live mirror (auto-loaded by opencode):** `C:\Users\mma_7\.config\opencode\agents\`
@@ -16,21 +16,21 @@ pwsh -NoProfile -File D:\workspaces\agents\scripts\validate-workspace.ps1 -Sync
 
 | Persona | Domain | Skills |
 |---|---|---|
-| `ml-engineer` | Training, fine-tuning, distributed, multimodal, interpretability, production ML/NLP | 42 |
+| `ml-engineer` | Training, fine-tuning, distributed, multimodal, interpretability, production ML/NLP | 40 |
 | `llm-inference` | Serving, quantization, context, inference perf, LLM architecture | 19 |
-| `mlops-engineer` | Tracking, cloud GPU, eval harnesses, data curation, ML platform | 13 |
+| `mlops-engineer` | Tracking, cloud GPU, eval harnesses, data curation, ML platform | 12 |
 | `rag-data-engineer` | Retrieval, vector DBs, semantic memory (`leann-memory`), embeddings, tokenizers, search | 12 |
-| `agent-engineer` | Agents, prompting, structured output, Claude/Gemini APIs, MCP servers, LLM tracing, harnesses, multi-agent orchestration | 34 |
-| `software-architect` | System design, backend/API contracts, diagrams, tool/plan design, review & refactoring, docs, branded artifacts | 31 |
+| `agent-engineer` | Agents, prompting, structured output, Claude/Gemini APIs, MCP servers, LLM tracing, harnesses, multi-agent orchestration | 25 |
+| `software-architect` | System design, backend/API contracts, diagrams, tool/plan design, review & refactoring, docs, branded artifacts | 25 |
 | `research-scientist` | Ideation, papers, figures, posters, talks, ARA artifacts | 12 |
-| `security-engineer` | SAST/DAST/SCA, LLM guardrails, audit & offensive testing | 12 |
-| `devops-engineer` | Cloud, IaC, CI/CD, operational runbooks, build & release | 15 |
+| `security-engineer` | SAST/DAST/SCA, LLM guardrails, audit & offensive testing | 11 |
+| `devops-engineer` | Cloud, IaC, CI/CD, operational runbooks, build & release | 13 |
 | `software-developer` | Application code in any language/framework, data access, embedded/game/IoT | 29 |
-| `frontend-developer` | Web/mobile/desktop UI, frontend design, design systems, UX, accessibility | 15 |
-| `data-engineer` | Pipelines, ETL, analytics SQL, data science, database administration | 7 |
-| `business-analyst` | Market/product/process/quant analysis, AI analytics, GTM, legal & fintech advisory | 18 |
+| `frontend-developer` | Web/mobile/desktop UI, frontend design, design systems, UX, accessibility | 13 |
+| `data-engineer` | Pipelines, ETL, analytics SQL, data science, database administration | 5 |
+| `business-analyst` | Market/product/process/quant analysis, AI analytics, GTM, legal & fintech advisory | 17 |
 | `windows-automation` | PowerShell scripting, Windows/AD/M365 administration, IT ops routing | 8 |
-| `reliability-engineer` | SLOs, performance, chaos, incidents, QA, Playwright E2E & test automation | 10 |
+| `reliability-engineer` | SLOs, performance, chaos, incidents, QA, Playwright E2E & test automation | 9 |
 
 ## Utility Subagents (5)
 
@@ -46,160 +46,153 @@ pwsh -NoProfile -File D:\workspaces\agents\scripts\validate-workspace.ps1 -Sync
 
 *(Note: When a skill's folder name in `skills/` differs from its frontmatter `name`, the folder name is shown in parentheses `slug` (`folder`).)*
 
-### ml-engineer (42)
-Training frameworks: `axolotl`, `llama-factory`, `peft-fine-tuning` (`peft`), `unsloth`,
-`fine-tuning-with-trl` (`trl-fine-tuning`), `grpo-rl-training`, `simpo-training` (`simpo`),
-`verl-rl-training` (`verl`), `openrlhf-training` (`openrlhf`), `slime-rl-training` (`slime`),
-`miles-rl-training` (`miles`), `torchforge-rl-training` (`torchforge`),
+### ml-engineer (40)
+Training frameworks: `axolotl`, `llama-factory`, `peft-fine-tuning` (`peft`), `unsloth`
+`fine-tuning-with-trl` (`trl-fine-tuning`), `grpo-rl-training`, `simpo-training` (`simpo`)
+`verl-rl-training` (`verl`), `openrlhf-training` (`openrlhf`), `slime-rl-training` (`slime`)
+`miles-rl-training` (`miles`), `torchforge-rl-training` (`torchforge`)
 `implementing-llms-litgpt` (`litgpt`), `nanogpt`, `senior-ml-engineer` (`davila7-senior-ml-engineer`)
-Distributed: `deepspeed`, `training-llms-megatron` (`megatron-core`), `moe-training`,
-`distributed-llm-pretraining-torchtitan` (`torchtitan`), `pytorch-fsdp2`, `pytorch-lightning`,
-`huggingface-accelerate` (`accelerate`), `ray-train`, `ml-training-recipes`,
+Distributed: `deepspeed`, `training-llms-megatron` (`megatron-core`), `moe-training`
+`distributed-llm-pretraining-torchtitan` (`torchtitan`), `pytorch-fsdp2`, `pytorch-lightning`
+`huggingface-accelerate` (`accelerate`), `ray-train`, `ml-training-recipes`
 `optimizing-attention-flash` (`flash-attention`)
-Multimodal/robotics: `whisper`, `audiocraft-audio-generation` (`audiocraft`),
-`blip-2-vision-language` (`blip-2`), `llava`, `clip`,
-`stable-diffusion-image-generation` (`stable-diffusion`),
-`segment-anything-model` (`segment-anything`), `fine-tuning-openvla-oft` (`openvla-oft`),
+Multimodal/robotics: `whisper`, `audiocraft-audio-generation` (`audiocraft`)
+`blip-2-vision-language` (`blip-2`), `llava`, `clip`
+`stable-diffusion-image-generation` (`stable-diffusion`)
+`segment-anything-model` (`segment-anything`), `fine-tuning-openvla-oft` (`openvla-oft`)
 `fine-tuning-serving-openpi` (`openpi`), `evaluating-cosmos-policy` (`cosmos-policy`)
-Interpretability: `transformer-lens-interpretability` (`transformer-lens`),
-`nnsight-remote-interpretability` (`nnsight`), `pyvene-interventions` (`pyvene`),
+Interpretability: `transformer-lens-interpretability` (`transformer-lens`)
+`nnsight-remote-interpretability` (`nnsight`), `pyvene-interventions` (`pyvene`)
 `sparse-autoencoder-training` (`saelens`)
-Production ML/NLP: `ml-engineer`, `machine-learning-engineer`, `nlp-engineer`
+Production ML/NLP: `nlp-engineer`
 
 ### llm-inference (19)
-Serving: `serving-llms-vllm` (`vllm`), `sglang`, `tensorrt-llm`, `llama-cpp`,
+Serving: `serving-llms-vllm` (`vllm`), `sglang`, `tensorrt-llm`, `llama-cpp`
 `speculative-decoding`
-Compression: `gptq`, `awq-quantization` (`awq`), `gguf-quantization` (`gguf`),
-`hqq-quantization` (`hqq`), `quantizing-models-bitsandbytes` (`bitsandbytes`),
+Compression: `gptq`, `awq-quantization` (`awq`), `gguf-quantization` (`gguf`)
+`hqq-quantization` (`hqq`), `quantizing-models-bitsandbytes` (`bitsandbytes`)
 `model-pruning`, `knowledge-distillation`, `model-merging`
-Context/perf: `long-context`, `context-optimization` (`chakshugautam-context-optimization`),
-`optimizing-attention-flash` (`flash-attention`) (also under `ml-engineer`)
-Architectures: `mamba-architecture` (`mamba`), `rwkv-architecture` (`rwkv`),
+Context/perf: `long-context`, `context-optimization` (`chakshugautam-context-optimization`)
+`optimizing-attention-flash` (`flash-attention`) (also under )
+Architectures: `mamba-architecture` (`mamba`), `rwkv-architecture` (`rwkv`)
 `llm-architect`
 
-### mlops-engineer (13)
-Tracking: `weights-and-biases`, `mlflow`, `tensorboard`,
+### mlops-engineer (12)
+Tracking: `weights-and-biases`, `mlflow`, `tensorboard`
 `experiment-tracking-swanlab` (`swanlab`)
-Cloud: `modal-serverless-gpu` (`modal`), `skypilot-multi-cloud-orchestration` (`skypilot`),
+Cloud: `modal-serverless-gpu` (`modal`), `skypilot-multi-cloud-orchestration` (`skypilot`)
 `lambda-labs-gpu-cloud` (`lambda-labs`), `ray-data`
-Eval: `evaluating-llms-harness` (`lm-evaluation-harness`),
+Eval: `evaluating-llms-harness` (`lm-evaluation-harness`)
 `evaluating-code-models` (`bigcode-evaluation-harness`), `nemo-evaluator-sdk` (`nemo-evaluator`)
 Data: `nemo-curator`
-Platform: `mlops-engineer`
-
 ### rag-data-engineer (12)
-Retrieval & memory: `chroma`, `pinecone`, `qdrant-vector-search` (`qdrant`), `faiss`,
-`agentdb-semantic-vector-search` (`dnyoussef-agentdb-semantic-vector-search`),
+Retrieval & memory: `chroma`, `pinecone`, `qdrant-vector-search` (`qdrant`), `faiss`
+`agentdb-semantic-vector-search` (`dnyoussef-agentdb-semantic-vector-search`)
 `leann-memory`, `llamaindex`, `langchain`
-Embeddings/tokenizers: `sentence-transformers`, `sentencepiece`,
+Embeddings/tokenizers: `sentence-transformers`, `sentencepiece`
 `huggingface-tokenizers`
 Search: `search-specialist`
 
-### agent-engineer (34)
-Frameworks & SDKs: `crewai-multi-agent` (`crewai`), `autogpt-agents` (`autogpt`), `dspy`,
+### agent-engineer (25)
+Frameworks & SDKs: `crewai-multi-agent` (`crewai`), `autogpt-agents` (`autogpt`), `dspy`
 `evolving-ai-agents` (`a-evolve`), `claude-api`
-Harnesses, MCP & skills: `harness-creator`, `mcp-builder`, `skill-creator`, `cua-driver`, `agent-desktop`, `find-skills`
-Prompting/structured: `senior-prompt-engineer` (`alirezarezvani-senior-prompt-engineer`),
+Harnesses, MCP & skills: `harness-creator`, `mcp-builder`, `skill-creator`, `cua-driver`
+Prompting/structured: `senior-prompt-engineer` (`alirezarezvani-senior-prompt-engineer`)
 `outlines`, `guidance`, `instructor`
 Observability: `langsmith-observability` (`langsmith`), `phoenix-observability` (`phoenix`)
-Orchestration/context: `agent-organizer`, `multi-agent-coordinator`,
-`task-distributor`, `workflow-orchestrator`, `context-management`,
-`context-manager`, `error-coordinator`, `knowledge-synthesizer`, `slack-expert`
-LLM API integrations: `gemini-api-cli`, `gemini-api-dev`, `gemini-live-api-dev`,
-`gemini-omni-flash-api`, `google-file-api-expert`, `mcp-developer`,
-`prompt-engineer`, `ai-engineer`
-
-### software-architect (31)
-Architecture: `senior-architect` (`davila7-senior-architect`),
-`software-architecture` (`sickn33-software-architecture`),
-`c4-architecture` (`softaworks-c4-architecture`), `c4-modeling` (`consiliency-c4-modeling`),
+Orchestration/context: `multi-agent-coordinator`
+`context-management`
+`error-coordinator`, `knowledge-synthesizer`, `slack-expert`
+LLM API integrations: `gemini-api-cli`, `gemini-api-dev`, `gemini-live-api-dev`
+`gemini-omni-flash-api`, `google-file-api-expert`
+### software-architect (25)
+Architecture: `senior-architect` (`davila7-senior-architect`)
+`c4-architecture` (`softaworks-c4-architecture`)
 `mermaid-diagrams` (`softaworks-mermaid-diagrams`)
-Backend/API: `senior-backend` (`alirezarezvani-senior-backend`),
+Backend/API: `senior-backend` (`alirezarezvani-senior-backend`)
 `sop-api-development` (`dnyoussef-sop-api-development`)
-Tools/workflows: `cli-design-expert` (`dammianmiller-cli-design-expert`),
+Tools/workflows: `cli-design-expert` (`dammianmiller-cli-design-expert`)
 `tool-design` (`sickn33-tool-design`), `writing-plans`
-Brand & creative artifacts: `teardown`, `theme-factory`, `canvas-design`,
+Brand & creative artifacts: `teardown`, `theme-factory`, `canvas-design`
 `algorithmic-art`, `brand-guidelines`, `slack-gif-creator`
-API & documentation: `api-designer`, `api-documenter`,
-`api-auditor` (`basic-sample-api-auditor`), `documentation-engineer`,
-`technical-writer`
-Review & developer tooling: `architect-reviewer`, `code-reviewer`,
-`refactoring-specialist`, `legacy-modernizer`, `debugger`, `dependency-manager`,
-`dx-optimizer`, `tooling-engineer`, `cli-developer`, `git-workflow-manager`
+API & documentation: `api-designer`, `api-documenter`
+`api-auditor` (`basic-sample-api-auditor`), `documentation-engineer`
+`refactoring-specialist`, `legacy-modernizer`, `debugger`, `dependency-manager`
+`dx-optimizer`, `tooling-engineer`, `git-workflow-manager`
 
 ### research-scientist (12)
-Ideation: `brainstorming-research-ideas`, `creative-thinking-for-research`,
-`hypothesis-generation` (`k-dense-ai-hypothesis-generation`),
+Ideation: `brainstorming-research-ideas`, `creative-thinking-for-research`
+`hypothesis-generation` (`k-dense-ai-hypothesis-generation`)
 `autoresearch` (`0-autoresearch-skill`)
 Writing: `ml-paper-writing`, `systems-paper-writing`
-Dissemination: `academic-plotting`, `presenting-conference-talks`,
+Dissemination: `academic-plotting`, `presenting-conference-talks`
 `latex-posters` (`davila7-latex-posters`)
-Research artifacts (ARA): `ara-compiler`, `ara-research-manager`,
+Research artifacts (ARA): `ara-compiler`, `ara-research-manager`
 `ara-rigor-reviewer`
 
-### security-engineer (12)
-Scanning: `sast-semgrep` (`agentsecops-sast-semgrep`),
+### security-engineer (11)
+Scanning: `sast-semgrep` (`agentsecops-sast-semgrep`)
 `dast-nuclei` (`agentsecops-dast-nuclei`), `sca-trivy` (`agentsecops-sca-trivy`)
-Guardrails: `llamaguard`, `prompt-guard`, `nemo-guardrails`,
+Guardrails: `llamaguard`, `prompt-guard`, `nemo-guardrails`
 `constitutional-ai`
-Audit & offensive: `security-engineer`, `ad-security-reviewer`,
+Audit & offensive: `ad-security-reviewer`
 `penetration-tester`, `security-auditor`, `compliance-auditor`
 
-### devops-engineer (15)
-`cloud-devops` (`sickn33-cloud-devops`), `senior-devops` (`alirezarezvani-senior-devops`),
-`devops-orchestrator` (`brownbull-devops-orchestrator`),
-`devops-troubleshooter` (`sickn33-devops-troubleshooter`),
-`devops-runbooks` (`89jobrien-devops-runbooks`),
+### devops-engineer (13)
+`senior-devops` (`alirezarezvani-senior-devops`)
+`devops-orchestrator` (`brownbull-devops-orchestrator`)
+`devops-troubleshooter` (`sickn33-devops-troubleshooter`)
+`devops-runbooks` (`89jobrien-devops-runbooks`)
 `infrastructure-reporting` (`dataknifeai-infrastructure-reporting`)
-Cloud, network & IaC: `devops-engineer`, `azure-infra-engineer`,
-`cloud-architect`, `kubernetes-specialist`, `network-engineer`,
+Cloud, network & IaC: `azure-infra-engineer`
+`cloud-architect`, `kubernetes-specialist`, `network-engineer`
 `platform-engineer`, `terraform-engineer`
 Build & release: `build-engineer`, `deployment-engineer`
 
 ### software-developer (29)
-Languages: `python-pro`, `javascript-pro`, `typescript-pro`, `golang-pro`,
-`rust-engineer`, `cpp-pro`, `csharp-developer`, `java-architect`,
-`kotlin-specialist`, `swift-expert`, `php-pro`, `elixir-expert`,
+Languages: `python-pro`, `javascript-pro`, `typescript-pro`, `golang-pro`
+`rust-engineer`, `cpp-pro`, `csharp-developer`, `java-architect`
+`kotlin-specialist`, `swift-expert`, `php-pro`, `elixir-expert`
 `dotnet-core-expert`, `dotnet-framework-4.8-expert`
-Web frameworks & backends: `django-developer`, `spring-boot-engineer`,
-`laravel-specialist`, `rails-expert`, `backend-developer`,
+Web frameworks & backends: `django-developer`, `spring-boot-engineer`
+`laravel-specialist`, `rails-expert`, `backend-developer`
 `microservices-architect`, `wordpress-master`, `blockchain-developer`
-Data access & protocols: `sql-pro`, `postgres-pro`, `graphql-architect`,
+Data access & protocols: `sql-pro`, `postgres-pro`, `graphql-architect`
 `websocket-engineer`
 Edge/games/embedded: `game-developer`, `embedded-systems`, `iot-engineer`
 
-### frontend-developer (15)
-Web: `angular-architect`, `react-specialist`, `vue-expert`, `nextjs-developer`,
-`frontend-developer`, `fullstack-developer`
-Mobile & desktop: `mobile-app-developer`, `mobile-developer`, `flutter-expert`,
+### frontend-developer (13)
+Web: `angular-architect`, `react-specialist`, `vue-expert`, `nextjs-developer`
+`fullstack-developer`
+Mobile & desktop: `mobile-developer`, `flutter-expert`
 `electron-pro`
-Design & UX: `frontend-design`, `web-artifacts-builder`, `ui-designer`,
+Design & UX: `frontend-design`, `web-artifacts-builder`, `ui-designer`
 `ux-researcher`, `accessibility-tester`
 
-### data-engineer (7)
-Pipelines: `data-engineer`, `data-engineer-2` (`data-engineer-pro`)
-Analytics & data science: `data-analyst`, `data-scientist`, `data-researcher`
+### data-engineer (5)
+Pipelines: `data-engineer-2` (`data-engineer-pro`)
+Analytics & data science: `data-analyst`, `data-scientist`
 Databases: `database-administrator`, `database-optimizer`
 
-### business-analyst (18)
-Business & AI analytics: `business-analyst`, `ai-business-analytics` (`sickn33-business-analyst`)
-Market research: `market-researcher`, `competitive-analyst`, `trend-analyst`,
+### business-analyst (17)
+Business & AI analytics: `ai-business-analytics` (`sickn33-business-analyst`)
+Market research: `market-researcher`, `competitive-analyst`, `trend-analyst`
 `research-analyst`
 Product & delivery: `product-manager`, `project-manager`, `scrum-master`
-Finance & risk: `quant-analyst`, `risk-manager`, `fintech-engineer`,
+Finance & risk: `quant-analyst`, `risk-manager`, `fintech-engineer`
 `payment-integration`
-Go-to-market: `sales-engineer`, `seo-specialist`, `content-marketer`,
+Go-to-market: `sales-engineer`, `seo-specialist`, `content-marketer`
 `customer-success-manager`, `legal-advisor`
 
 ### windows-automation (8)
-PowerShell: `powershell-5.1-expert`, `powershell-7-expert`,
-`powershell-module-architect`, `powershell-security-hardening`,
+PowerShell: `powershell-5.1-expert`, `powershell-7-expert`
+`powershell-module-architect`, `powershell-security-hardening`
 `powershell-ui-architect`
 Administration: `windows-infra-admin`, `m365-admin`, `it-ops-orchestrator`
 
-### reliability-engineer (10)
-Reliability & incidents: `sre-engineer`, `chaos-engineer`,
-`incident-responder`, `devops-incident-responder`, `error-detective`
+### reliability-engineer (9)
+Reliability & incidents: `sre-engineer`, `chaos-engineer`
+`incident-responder`, `error-detective`
 Performance: `performance-engineer`, `performance-monitor`
 Quality & testing: `qa-expert`, `test-automator`, `webapp-testing`
 

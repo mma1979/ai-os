@@ -1,6 +1,6 @@
 ---
 name: tool-discovery
-description: "Recommend the right workspace personas, utility subagents, and skills for any task across all 19 personas and 296 installed skills. Triggers on: which agent, which persona, which skill, what tool should I use, help me choose, recommend agent, find the right tool."
+description: "Recommend the right workspace personas, utility subagents, and skills for any task across all 19 personas and 296 installed skills."
 license: MIT
 allowed-tools: "Read Glob"
 metadata:

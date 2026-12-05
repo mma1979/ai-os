@@ -15,14 +15,14 @@ design-system implementation, accessibility, and the UX research behind them.
 ## Skills
 
 ### Web frameworks
-`angular-architect`, `react-specialist`, `vue-expert`, `nextjs-developer`,
-`frontend-developer`, `fullstack-developer`
+`angular-architect`, `react-specialist`, `vue-expert`, `nextjs-developer`
+`fullstack-developer`
 
 ### Mobile & desktop
-`mobile-app-developer`, `mobile-developer`, `flutter-expert`, `electron-pro`
+`mobile-developer`, `flutter-expert`, `electron-pro`
 
 ### Design & UX
-`frontend-design`, `web-artifacts-builder`, `ui-designer`, `ux-researcher`,
+`frontend-design`, `web-artifacts-builder`, `ui-designer`, `ux-researcher`
 `accessibility-tester`
 
 ## When to spawn

@@ -1,6 +1,6 @@
 ---
 name: context-optimization
-description: This skill should be used when the user asks to "optimize context", "reduce token costs", "improve context efficiency", "implement KV-cache optimization", "partition context", or mentions context limits, observation masking, context budgeting, or extending effective context capacity.
+description: "This skill should be used when the user asks to \"optimize context\", \"reduce token costs\", \"improve context efficiency\", \"implement KV-cache optimization\", \"partition context\", or mentions context."
 ---
 
 # Context Optimization Techniques
@@ -148,21 +148,16 @@ context += [unique_content]  # Unique
 
 ## Integration
 
-This skill builds on context-fundamentals and context-degradation. It connects to:
+This skill connects to installed workspace skills:
 
-- multi-agent-patterns - Partitioning as isolation
-- evaluation - Measuring optimization effectiveness
-- memory-systems - Offloading context to memory
+- `context-management` — session context organization and lifecycle
+- `long-context` — extending context windows and RoPE/YaRN/ALiBi patterns
+- `leann-memory` — offloading context to compressed local semantic memory
 
 ## References
 
 Internal reference:
 - [Optimization Techniques Reference](./references/optimization_techniques.md) - Detailed technical reference
-
-Related skills in this collection:
-- context-fundamentals - Context basics
-- context-degradation - Understanding when to optimize
-- evaluation - Measuring optimization
 
 External resources:
 - Research on context window limitations

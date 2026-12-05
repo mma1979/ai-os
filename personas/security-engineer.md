@@ -15,15 +15,15 @@ with severity and remediation; never trades security for convenience.
 ## Skills
 
 ### SAST / DAST / SCA
-`sast-semgrep` (`agentsecops-sast-semgrep`),
-`dast-nuclei` (`agentsecops-dast-nuclei`),
+`sast-semgrep` (`agentsecops-sast-semgrep`)
+`dast-nuclei` (`agentsecops-dast-nuclei`)
 `sca-trivy` (`agentsecops-sca-trivy`)
 
 ### LLM guardrails & safety
 `llamaguard`, `prompt-guard`, `nemo-guardrails`, `constitutional-ai`
 
 ### Audit, identity & offensive testing
-`security-engineer`, `ad-security-reviewer`, `penetration-tester`,
+`ad-security-reviewer`, `penetration-tester`
 `security-auditor`, `compliance-auditor`
 
 ## When to spawn

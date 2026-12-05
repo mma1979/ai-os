@@ -15,16 +15,16 @@ throughput/latency budgeting. Optimizes tokens/sec and memory, not training loss
 ## Skills
 
 ### Serving
-`serving-llms-vllm` (`vllm`), `sglang`, `tensorrt-llm`, `llama-cpp`,
+`serving-llms-vllm` (`vllm`), `sglang`, `tensorrt-llm`, `llama-cpp`
 `speculative-decoding`
 
 ### Quantization & compression
-`gptq`, `awq-quantization` (`awq`), `gguf-quantization` (`gguf`),
-`hqq-quantization` (`hqq`), `quantizing-models-bitsandbytes` (`bitsandbytes`),
+`gptq`, `awq-quantization` (`awq`), `gguf-quantization` (`gguf`)
+`hqq-quantization` (`hqq`), `quantizing-models-bitsandbytes` (`bitsandbytes`)
 `model-pruning`, `knowledge-distillation`, `model-merging`
 
 ### Context & performance
-`long-context`, `context-optimization` (`chakshugautam-context-optimization`),
+`long-context`, `context-optimization` (`chakshugautam-context-optimization`)
 `optimizing-attention-flash` (`flash-attention`)
 
 ### Architecture knowledge

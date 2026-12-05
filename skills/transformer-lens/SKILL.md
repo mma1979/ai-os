@@ -1,6 +1,6 @@
 ---
 name: transformer-lens-interpretability
-description: Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation caching. Use when reverse-engineering model algorithms, studying attention patterns, or performing activation patching experiments.
+description: "Provides guidance for mechanistic interpretability research using TransformerLens to inspect and manipulate transformer internals via HookPoints and activation caching."
 version: 1.0.0
 author: Orchestra Research
 license: MIT

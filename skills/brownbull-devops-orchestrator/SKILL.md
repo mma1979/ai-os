@@ -1,6 +1,6 @@
 ---
 name: devops-orchestrator
-description: Coordinates infrastructure, CI/CD, and deployment tasks. Use when provisioning infrastructure, setting up pipelines, configuring monitoring, or managing deployments. Applies devops-standard.md with DORA metrics.
+description: "Coordinates infrastructure, CI/CD, and deployment tasks. Use when provisioning infrastructure, setting up pipelines, configuring monitoring, or managing deployments."
 ---
 
 # DevOps Orchestrator Skill

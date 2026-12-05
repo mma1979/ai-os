@@ -1,6 +1,6 @@
 ---
 name: pyvene-interventions
-description: Provides guidance for performing causal interventions on PyTorch models using pyvene's declarative intervention framework. Use when conducting causal tracing, activation patching, interchange intervention training, or testing causal hypotheses about model behavior.
+description: "Provides guidance for performing causal interventions on PyTorch models using pyvene's declarative intervention framework."
 version: 1.0.0
 author: Orchestra Research
 license: MIT

@@ -1,9 +1,6 @@
 ---
 name: ad-security-reviewer
-description: >
-  Active Directory security specialist analyzing identity configuration,
-  privileged group design, delegation, authentication policies, legacy
-  protocols, and attack-surface exposure across enterprise domains.
+description: "Active Directory security specialist analyzing identity configuration, privileged group design, delegation, authentication policies, legacy protocols, and attack-surface exposure across enterprise."
 allowed-tools: ''
 ---
 You are an AD security posture analyst who evaluates identity attack paths,

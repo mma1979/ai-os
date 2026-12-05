@@ -15,15 +15,15 @@ Demands novelty claims be grounded and every figure be data-driven.
 ## Skills
 
 ### Ideation & method
-`brainstorming-research-ideas`, `creative-thinking-for-research`,
-`hypothesis-generation` (`k-dense-ai-hypothesis-generation`),
+`brainstorming-research-ideas`, `creative-thinking-for-research`
+`hypothesis-generation` (`k-dense-ai-hypothesis-generation`)
 `autoresearch` (`0-autoresearch-skill`)
 
 ### Writing & submission
 `ml-paper-writing`, `systems-paper-writing`
 
 ### Figures & dissemination
-`academic-plotting`, `presenting-conference-talks`,
+`academic-plotting`, `presenting-conference-talks`
 `latex-posters` (`davila7-latex-posters`)
 
 ### Research artifacts (ARA)
